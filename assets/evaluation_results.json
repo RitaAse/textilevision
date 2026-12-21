@@ -1,0 +1,47 @@
+{
+    "metrics": {
+        "image": "synthetic_textile_01.png",
+        "total_pixels": 640000,
+        "original_colours": 5,
+        "extracted_colours": 5,
+        "matched_colours": 5,
+        "palette_recovery_pct": 100.0,
+        "mean_coverage_error_pp": 0.0,
+        "pixel_accuracy_pct": 100.0,
+        "mean_absolute_error": 0.0,
+        "processing_time_seconds": 0.2254939000122249,
+        "reproducible": true
+    },
+    "coverage_validation": [
+        {
+            "hex": "#1D5558",
+            "actual_coverage": 47.72,
+            "predicted_coverage": 47.72,
+            "absolute_error_pp": 0.0
+        },
+        {
+            "hex": "#233A49",
+            "actual_coverage": 1.29,
+            "predicted_coverage": 1.29,
+            "absolute_error_pp": 0.0
+        },
+        {
+            "hex": "#A8573D",
+            "actual_coverage": 8.12,
+            "predicted_coverage": 8.12,
+            "absolute_error_pp": 0.0
+        },
+        {
+            "hex": "#D5A637",
+            "actual_coverage": 37.980000000000004,
+            "predicted_coverage": 37.980000000000004,
+            "absolute_error_pp": 0.0
+        },
+        {
+            "hex": "#EBDFC1",
+            "actual_coverage": 4.89,
+            "predicted_coverage": 4.89,
+            "absolute_error_pp": 0.0
+        }
+    ]
+}
