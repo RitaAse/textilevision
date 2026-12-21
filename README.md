@@ -1,25 +1,39 @@
 
 # TextileVision
-### Intelligent Textile Design & Production Assistant
+### AI-Powered Textile Design & Creative Workflow Automation
 
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Status](https://img.shields.io/badge/Status-Active%20Development-orange)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-OpenCV-green)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange)
 
 ## Project Overview
 
-TextileVision is a computer vision and image-processing application designed to support textile designers and creative production teams by automating repetitive image-processing tasks.
+TextileVision is an AI-powered computer vision and software automation project designed to support textile designers, creative development teams and digital production workflows.
 
-The project explores how computer vision, machine learning and conventional software automation can improve creative workflows while maintaining human control over design decisions.
+The project explores how artificial intelligence, computer vision and conventional image-processing techniques can be combined to automate repetitive creative tasks, including colour analysis, colour separation, colourway generation, pattern recognition and digital asset preparation.
+
+Rather than replacing creative judgement, TextileVision aims to provide intelligent tools that enable creative professionals to work more efficiently while maintaining control over design decisions.
+
+The project adopts a modular software architecture, with an emphasis on computational efficiency, reproducibility, usability and measurable business value.
+
+
 
 ## Business Problem
 
-Preparing textile designs for further editing and production can involve repetitive manual tasks, including identifying colours, separating colour regions, generating alternative colourways and preparing digital assets.
+Textile design and creative production workflows can involve repetitive and time-consuming image-processing tasks, including:
 
-These tasks can become increasingly time-consuming when working with complex textile patterns.
+- Identifying and analysing colours within complex textile designs.
+- Manually selecting and separating colour regions.
+- Creating alternative colourways while preserving original design elements.
+- Identifying repeating patterns and preparing seamless designs.
+- Preparing and exporting digital assets for further editing.
+- Processing multiple designs consistently.
 
-TextileVision explores how selected stages of this workflow can be automated to support creative professionals.
+Although conventional image-editing software provides extensive functionality, selected tasks may still require significant manual intervention.
+
+TextileVision investigates how computer vision, machine learning and software automation can streamline these processes, reduce repetitive workloads and support creative exploration.
+
 
 ## Project Objectives
 
@@ -29,6 +43,46 @@ TextileVision explores how selected stages of this workflow can be automated to 
 - Generate alternative colourways while preserving design patterns.
 - Automate the preparation and export of creative assets.
 - Provide an interactive interface that maintains designer control.
+
+
+## Proposed Solution Architecture
+
+TextileVision is designed as a modular image-processing system consisting of five functional layers:
+
+1. Input and Validation
+   - Image upload
+   - File validation
+   - Image preprocessing and enhancement
+
+2. Computer Vision and Machine Learning
+   - Colour space transformations
+   - Dominant colour extraction
+   - Image segmentation
+   - Pattern repeat detection
+
+3. Creative Workflow Automation
+   - Colour separation
+   - Interactive recolouring
+   - Alternative colourway generation
+   - Batch image processing
+
+4. User Interaction
+   - Interactive Streamlit application
+   - Configurable processing parameters
+   - Real-time previews
+   - Human review and validation
+
+5. Output and Integration
+   - Processed image exports
+   - Individual colour masks
+   - Editable creative assets
+   - Structured colour metadata
+   - Batch export packages
+
+The architecture separates core image-processing algorithms from the user interface, supporting maintainability, testing and potential integration with external creative applications.
+
+The system is being implemented incrementally, with completed functionality documented in the Current Implementation section.
+
 
 ## Current Implementation
 
@@ -116,17 +170,63 @@ These results demonstrate the feasibility of the initial approach under controll
 
 Detailed results are available in [evaluation_results.json](assets/evaluation_results.json).
 
+
+## Evaluation Framework
+
+TextileVision is being evaluated across three dimensions.
+
+### Technical Performance
+
+- Colour palette recovery
+- Colour segmentation accuracy
+- Pixel reconstruction accuracy
+- Perceptual colour differences
+- Pattern repeat detection accuracy
+- Preservation of original design structures
+
+### Software Engineering Performance
+
+- Processing runtime
+- Computational efficiency
+- Memory consumption
+- Reproducibility
+- Input validation and error handling
+- Automated testing
+- Batch-processing performance
+
+### Business and Workflow Value
+
+- Reduction in manual image-processing time
+- Automation of repetitive creative tasks
+- Consistency of generated outputs
+- Usability and creative control
+- Suitability of exported assets for downstream workflows
+
+The evaluation will use controlled synthetic images and real-world textile photographs to assess both algorithm correctness and practical applicability.
+
+Where appropriate, automated workflows will be benchmarked against equivalent manual image-editing processes.
+
+
+
 ## Potential Business Value
 
-TextileVision explores opportunities to:
+TextileVision explores the application of AI and software automation across textile design, creative development and digital production preparation.
 
-- Reduce repetitive manual colour identification tasks.
-- Support creative exploration and colourway development.
-- Simplify the preparation of digital textile assets.
-- Improve consistency in image-processing workflows.
-- Provide structured colour information for downstream applications.
+| Business Area | Potential Value |
+|---|---|
+| Creative Development | Reduce repetitive image-editing tasks and support design exploration |
+| Textile Design | Enable efficient colour analysis and alternative colourway generation |
+| Production Preparation | Support automated colour separation and digital asset preparation |
+| Operational Efficiency | Reduce manual processing effort through repeatable workflows |
+| Digital Transformation | Demonstrate opportunities for integrating AI and automation into existing creative processes |
+| Knowledge and Data Management | Generate structured colour metadata for downstream applications |
 
-The potential operational benefits require further validation with real-world images and creative professionals.
+The project prioritises practical business value rather than the use of AI for its own sake.
+
+Conventional image-processing algorithms are used where they provide simpler, more efficient or more reliable solutions than machine learning.
+
+Operational benefits will be quantified through subsequent workflow benchmarking and real-world evaluation.
+
 
 ## Technology Stack
 
